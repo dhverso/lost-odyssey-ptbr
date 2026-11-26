@@ -5,7 +5,7 @@
 ![Idioma](https://img.shields.io/badge/idioma-Portugu%C3%AAs%20(BR)-009c3b)
 ![Plataforma](https://img.shields.io/badge/plataforma-PC%20%2F%20Xbox%20360-107c10)
 ![Versão do jogo](https://img.shields.io/badge/vers%C3%A3o%20do%20jogo-Xbox%20360%20EUA%2FEuropa-555)
-![Release](https://img.shields.io/github/v/release/0xdhx0/lost-odyssey-ptbr?label=tradu%C3%A7%C3%A3o)
+![Release](https://img.shields.io/github/v/release/dhverso/lost-odyssey-ptbr?label=tradu%C3%A7%C3%A3o)
 ![Uso](https://img.shields.io/badge/uso-n%C3%A3o--comercial-c0392b)
 
 Tradução de fã do **Lost Odyssey** (Xbox 360, versão EUA/Europa), para jogar no PC pelo
@@ -165,7 +165,7 @@ joga (PC ou discos), o lugar do jogo e, se puder, mande um print. Toda correçã
 
 ## 🙏 Créditos
 
-- **Tradução, revisão, imagens e ferramentas:** [0xdhx0](https://github.com/0xdhx0).
+- **Tradução, revisão, imagens e ferramentas:** [DHverso](https://github.com/dhverso).
 - **[LostOdysseyRecomp](https://github.com/freefrank/LostOdysseyRecomp)**, que torna possível traduzir o jogo com
   pacotes de idioma e texturas.
 - **[xdelta](https://github.com/jmacd/xdelta-gpl)** e **[extract-xiso](https://github.com/XboxDev/extract-xiso)**, usados
