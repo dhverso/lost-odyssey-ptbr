@@ -166,6 +166,7 @@ joga (PC ou discos), o lugar do jogo e, se puder, mande um print. Toda correçã
 ## 🙏 Créditos
 
 - **Tradução, revisão, imagens e ferramentas:** [DHverso](https://github.com/dhverso).
+- **Acompanhe o DHverso:** [site](https://dhverso.com.br), [YouTube](https://www.youtube.com/@dhversobr) e [X](https://x.com/dhverso).
 - **[LostOdysseyRecomp](https://github.com/freefrank/LostOdysseyRecomp)**, que torna possível traduzir o jogo com
   pacotes de idioma e texturas.
 - **[xdelta](https://github.com/jmacd/xdelta-gpl)** e **[extract-xiso](https://github.com/XboxDev/extract-xiso)**, usados
