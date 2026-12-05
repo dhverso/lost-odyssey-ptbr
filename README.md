@@ -1,4 +1,4 @@
-![Lost Odyssey — Tradução PT-BR](imagens/banner.png)
+![Lost Odyssey — Tradução PT-BR](imagens/banner_v2.png)
 
 # ⚔️ Lost Odyssey (PC / Xbox 360) — Tradução PT-BR
 
