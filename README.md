@@ -1,4 +1,4 @@
-![Lost Odyssey — Tradução PT-BR](imagens/banner_v2.png)
+![Lost Odyssey — Tradução PT-BR](imagens/banner_v3.png)
 
 # ⚔️ Lost Odyssey (PC / Xbox 360) — Tradução PT-BR
 
@@ -114,15 +114,15 @@ Feche o jogo antes.
 
 Feche o emulador antes.
 
-1. Baixe o `LostOdyssey_PTBR_Discos` na página de [Releases](../../releases/latest) e descompacte.
-2. Abra **`Aplicar Traducao (Windows).bat`** (no Linux ou Steam Deck: `./aplicar_traducao_linux.sh`, com o `xdelta3`
-   instalado).
+1. Baixe o `LostOdyssey_PTBR_Discos` na página de [Releases](../../releases/latest) e **extraia o zip inteiro**.
+2. Abra **`Aplicar Traducao (Windows).bat`** (no Linux: `bash aplicar_traducao_linux.sh`, com o `xdelta3` instalado).
 3. Diga onde está o jogo:
    - **1 - Em pastas:** escolha a pasta de um disco, a pasta que tem os 4 discos dentro ou a pasta `content` do Xenia
      (para as DLCs).
    - **2 - Em ISO:** escolha as ISOs (pode marcar as 4). Cada uma é extraída para uma pasta com o mesmo nome, ao lado da
-     ISO (cerca de 5,4 GB por disco), e a tradução vai nessa pasta. A ISO não é alterada.
+     ISO (até 6 GB por disco), e a tradução vai nessa pasta. A ISO não é alterada.
 4. Escolha **1 - Instalar a tradução**. O programa reconhece cada disco e cada DLC sozinho.
+   No fim, leia o resumo: disco em "Ficou de fora" não foi traduzido, e o motivo aparece ao lado.
 5. Rode o jogo pela pasta (no Xenia, abra o `default.xex`). Deixe o idioma do console ou do emulador em **inglês** (no
    Xenia: `user_language = 1`).
 
@@ -136,6 +136,8 @@ existem no pacote do PC.
 
 - **Para atualizar** a partir de qualquer versão anterior (inclusive a antiga "Nomes Originais"): rode o programa novo e
   escolha **1**. Ele reconhece a versão anterior e atualiza a partir do backup dos originais.
+- **Não apague a pasta `_backup_original_ptbr`:** sem ela não dá para atualizar nem desinstalar. Se já apagou, extraia o
+  disco de novo com a ISO.
 - **Para desinstalar:** rode o programa e escolha **2** (volta os arquivos originais).
 
 ## 🔒 Segurança
@@ -153,7 +155,7 @@ existem no pacote do PC.
 | (PC) O idioma "Português" não aparece | A pasta foi copiada para o lugar errado (tem que ficar `mods/lo-ptbr/language.ini`, não `mods/mods/lo-ptbr`) ou o LostOdysseyRecomp é antigo. |
 | (PC) Imagens da batalha em inglês | Faltou copiar `lo-ptbr-texturas`. |
 | (Discos) "Nenhum disco encontrado" | A pasta escolhida não tem o jogo extraído (use a opção 2 para ISO) ou não é a versão EUA/Europa. |
-| (Discos) "Ignorado (versão desconhecida ou modificada)" | Os arquivos do disco foram alterados por outro mod ou são de outra versão do jogo. |
+| (Discos) "Ficou de fora" | Aquele disco não foi traduzido: os arquivos estão danificados, foram alterados por outro mod ou são de outra versão do jogo. O motivo e o que fazer aparecem na tela. |
 | (Discos) Imagens da batalha em inglês | Normal nos discos: as imagens traduzidas só existem no pacote do PC. |
 | Textos misturados depois de atualizar | Você carregou um *save state* feito com a versão anterior. Feche o jogo e continue pelo save normal. |
 | Travamento | Abra uma issue informando onde aconteceu. |
