@@ -22,12 +22,10 @@ Sonhos, magias, itens, monstros, lugares e imagens com texto em português.
 
 | | |
 |---|---|
-| ![Tela de título](imagens/fotos/01_titulo.jpg) | ![Menu](imagens/fotos/02_menu.jpg) |
-| Tela de título | Menu (PV, PM e G-CG) |
-| ![Status](imagens/fotos/03_status.jpg) | ![Cena](imagens/fotos/04_cena.jpg) |
-| Status do personagem | Legendas das cenas |
-| ![Batalha](imagens/fotos/05_batalha.jpg) | ![Resultados](imagens/fotos/06_resultados.jpg) |
-| Batalha | Resultados da batalha |
+| ![Tela de título](imagens/fotos/01_titulo.jpg) | ![Cena](imagens/fotos/04_cena.jpg) |
+| Tela de título | Legendas das cenas |
+| ![Menu](imagens/fotos/02_menu.jpg) | ![Batalha](imagens/fotos/05_batalha.jpg) |
+| Menu (PV, PM e G-CG) | Batalha |
 
 ## 📥 Download
 
