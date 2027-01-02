@@ -13,7 +13,7 @@ Tradução de fã do **Lost Odyssey** (Xbox 360, versão EUA/Europa), para jogar
 **Tradução completa para o português do Brasil**, com menus, história, diálogos, legendas, os contos de Mil Anos de
 Sonhos, magias, itens, monstros, lugares e imagens com texto em português.
 
-*Feita por fãs, para fãs. Gratuita, sem fins lucrativos e sem nenhuma ligação com a Microsoft ou a Mistwalker
+*Feita por fãs, para fãs. Sem fins lucrativos e sem nenhuma ligação com a Microsoft ou a Mistwalker
 (veja o aviso legal no fim desta página).*
 
 > ✅ O jogo inteiro está traduzido. Se achar algum problema, abra uma [issue](../../issues).
@@ -179,7 +179,7 @@ jeito de falar de cada personagem, medidos para caber na tela e testados no jogo
 
 ## ⚖️ Aviso legal e uso
 
-- Esta é uma **tradução feita por fãs, para fãs**, **gratuita** e **sem fins lucrativos**.
+- Esta é uma **tradução feita por fãs, para fãs** e **sem fins lucrativos**.
 - **Não temos nenhuma ligação** com a Microsoft, a Mistwalker, a feelplus ou qualquer outra empresa envolvida no jogo.
   O projeto não é oficial, nem aprovado ou apoiado por elas.
 - *Lost Odyssey* e todos os nomes, marcas e personagens pertencem aos seus donos (© Microsoft Corporation /
